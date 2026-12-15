@@ -87,7 +87,7 @@ body {
     background: var(--bg);
     color: var(--ink);
     font-family: 'DM Sans', sans-serif;
-    padding: 50px 0 90px;
+    padding: 120px 0 90px;
 }
 
 .blog-section *,
@@ -543,7 +543,7 @@ img { max-width: 100%; }
 
 /* Blog: clear the fixed navbar, tidy spacing on small screens */
 @media (max-width: 900px) {
-    .blog-intro { margin-top: 44px; }
+    .blog-intro { margin-top: 0; }
     .blog-featured { margin-bottom: 56px; }
     .blog-card-body p { min-height: 0; }
 }

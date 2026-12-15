@@ -4,27 +4,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Omega furniture | The Journal</title>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
-    <link rel="stylesheet" href="blog.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0a08">
+    <title>Omega Furniture | The Journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;800&family=Outfit:wght@300;400&display=swap"
-        rel="stylesheet">
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="shared.css">
 </head>
 
 <body>
     <!-- Navbar -->
-    <nav class="navbar">
-        <img src="logo.png" alt="logo">
+    <nav class="navbar" aria-label="Primary navigation">
+        <a href="index.html" class="nav-brand" aria-label="Omega Furniture Home">
+            <img src="logo.png" alt="Omega Furniture logo">
+            <span class="nav-brand-text">OMEGA</span>
+        </a>
         <div class="nav-links" id="navLinks">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="index.html#product">Product</a>
-            <a href="blog.html">Blog</a>
+            <a href="blog.html" class="active" aria-current="page">Blog</a>
             <a href="contact.html">Contact Us</a>
+            <a href="tel:+918606113332" class="nav-cta nav-cta-mobile"><i class="fa-solid fa-phone"></i><span>Call Now</span></a>
         </div>
+        <div class="nav-right">
+            <a href="tel:+918606113332" class="nav-cta nav-cta-desktop"><i class="fa-solid fa-phone"></i><span>Call Now</span></a>
             <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        </div>
     </nav>
     <section class="blog-section" id="blog">
         <div class="blog-wrap">
@@ -83,82 +92,64 @@
         </div>
     </section>
     <footer class="footer">
-        <div class="footer-top">
-            <!-- Left -->
-            <div class="footer-left">
-                <nav class="footer-nav">
-                    <a href="index.html">Home</a>
-                    <a href="about.html">About</a>
-                    <a href="index.html#product">Product</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="contact.html">Contact Us</a>
-                </nav>
-                <hr class="footer-line">
-                <a href="contact.html" class="footer-touch">Get In Touch</a>
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-brand-head">
+                        <img src="logo.png" alt="Omega Furniture logo">
+                        <div>
+                            <h3 class="footer-brand-name">OMEGA</h3>
+                            <span class="footer-brand-sub">Furniture &amp; Interiors · Est. 1996</span>
+                        </div>
+                    </a>
+                    <p class="footer-tagline">Crafting timeless solid wood furniture, bespoke sofas, and complete interior solutions for modern spaces across Kerala.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/omega_furniture_interiors?evlk=Znl3ajNtdHZsbWoy" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/omegafurnituresinteriors/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/916238163629" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Explore</h4>
+                    <nav class="footer-nav" aria-label="Footer navigation">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="index.html#product">Products</a>
+                        <a href="blog.html">Journal</a>
+                        <a href="contact.html">Contact Us</a>
+                    </nav>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Collections</h4>
+                    <nav class="footer-nav" aria-label="Furniture collections">
+                        <a href="index.html#product">Living Room</a>
+                        <a href="index.html#product">Bedroom</a>
+                        <a href="index.html#product">Dining &amp; Kitchen</a>
+                        <a href="index.html#product">Office Furniture</a>
+                        <a href="index.html#product">Furnishings</a>
+                    </nav>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Showroom</h4>
+                    <div class="footer-contact">
+                        <p class="footer-contact-item"><i class="fa-solid fa-phone"></i><a href="tel:+918606113332">+91 86061 13332</a></p>
+                        <p class="footer-contact-item"><i class="fa-regular fa-envelope"></i><a href="mailto:Omegafurnitureinteriors@gmail.com">Omegafurnitureinteriors@gmail.com</a></p>
+                        <p class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Anchampeedika Kannur Rd,<br>Kannur, Kerala 670331</span></p>
+                    </div>
+                </div>
             </div>
 
-            <!-- Right -->
-            <div class="footer-right">
-                <div class="footer-social">
-                    <a href="https://www.instagram.com/omega_furniture_interiors?evlk=Znl3ajNtdHZsbWoy" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://www.facebook.com/omegafurnituresinteriors/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                </div>
-
-                <div class="footer-contact">
-                    <p><i class="fa-solid fa-phone"></i><span>+91 86061 13332</span></p>
-                    <p><i class="fa-regular fa-envelope"></i><span>Omegafurnitureinteriors@gmail.com</span></p>
-                    <hr class="footer-line">
-                    <p><i class="fa-solid fa-location-dot"></i><span>Anchampeedika Kannur Rd,<br>
-                    Kannur, Kerala 670331</span></p>
-                </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Omega Furniture &amp; Interiors. All rights reserved.</p>
+                <p>Crafted with enduring care in <span>Kannur, Kerala</span></p>
             </div>
         </div>
-        <h2 class="footer-watermark">OMEGA</h2>
+        <h2 class="footer-watermark" aria-hidden="true">OMEGA</h2>
     </footer>
-    <script>
-// Shared navbar behaviour: hamburger toggle + hide-on-scroll.
-(function () {
-    const navbar = document.querySelector('.navbar');
-    const hamburger = document.getElementById('hamburger');
-    const navLinks = document.getElementById('navLinks');
-    if (!navbar || !hamburger || !navLinks) return;
-
-    function setOpen(open) {
-        navLinks.classList.toggle('active', open);
-        hamburger.classList.toggle('active', open);
-        hamburger.setAttribute('aria-expanded', String(open));
-        hamburger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-        if (open) navbar.classList.remove('nav-hidden');
-    }
-
-    hamburger.addEventListener('click', (e) => {
-        e.stopPropagation();
-        setOpen(!navLinks.classList.contains('active'));
-    });
-    navLinks.addEventListener('click', (e) => {
-        if (e.target.closest('a')) setOpen(false);
-    });
-    document.addEventListener('click', (e) => {
-        if (!navbar.contains(e.target)) setOpen(false);
-    });
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') setOpen(false);
-    });
-    window.addEventListener('resize', () => {
-        if (window.innerWidth > 900) setOpen(false);
-    });
-
-    // Hide on scroll down, show on scroll up (never while the menu is open)
-    let lastScroll = window.scrollY;
-    window.addEventListener('scroll', () => {
-        const current = window.scrollY;
-        if (navLinks.classList.contains('active')) { lastScroll = current; return; }
-        if (current > lastScroll && current > 100) navbar.classList.add('nav-hidden');
-        else if (current < lastScroll) navbar.classList.remove('nav-hidden');
-        lastScroll = current;
-    }, { passive: true });
-})();
-    </script>
+    <script src="shared.js"></script>
 </body>
 
 </html>

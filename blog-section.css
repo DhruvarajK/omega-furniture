@@ -11,7 +11,7 @@
   color: var(--ink);
   font-family: 'DM Sans', system-ui, sans-serif;
   line-height: 1.6;
-  padding: 24px 0 80px;
+  padding: 110px 0 80px;
   scroll-margin-top: 80px;
 }
 .blog-section *,

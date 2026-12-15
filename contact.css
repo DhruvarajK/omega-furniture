@@ -3,6 +3,7 @@ body {
     margin: 0;
     padding: 0;
     background: #2b2823;
+    font-family: 'DM Sans', sans-serif;
 }
 
 /* Navbar */
@@ -77,12 +78,12 @@ body {
     --line: rgba(201, 164, 92, .35);
 
     min-height: auto;
-    padding: 60px 25px 70px;
+    padding: 125px 25px 80px;
     background:
         linear-gradient(180deg, rgba(10, 9, 8, .78), rgba(10, 9, 8, .9)),
         url('images/contact.png') center / cover no-repeat fixed;
     color: var(--ink);
-    font-family: 'Jost', sans-serif;
+    font-family: 'Inter', system-ui, sans-serif;
     font-weight: 300;
 }
 
@@ -168,7 +169,7 @@ body {
     border: none;
     border-bottom: 1px solid var(--line);
     color: var(--ink);
-    font: 400 12px 'Jost', sans-serif;
+    font: 400 12px 'Inter', sans-serif;
     letter-spacing: 2px;
     padding: 11px 4px;
     outline: none;
@@ -198,7 +199,7 @@ body {
     background: transparent;
     color: var(--gold);
     border: 1px solid var(--gold);
-    font: 500 11px 'Jost', sans-serif;
+    font: 500 11px 'Inter', sans-serif;
     letter-spacing: 4px;
     text-transform: uppercase;
     cursor: pointer;
