@@ -492,7 +492,7 @@ h4 a,
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.4fr 0.85fr 0.95fr 1.25fr;
+    grid-template-columns: 1.4fr 0.85fr 1.25fr;
     gap: 44px;
     padding-bottom: 52px;
 }
@@ -681,7 +681,7 @@ h4 a,
 .footer-bottom {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 12px 24px;
     padding-top: 22px;
@@ -689,6 +689,7 @@ h4 a,
     font-size: 13.5px;
     color: rgba(181, 171, 156, 0.85);
     letter-spacing: 0.03em;
+    text-align: center;
 }
 
 .footer-bottom p {
