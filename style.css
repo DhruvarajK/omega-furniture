@@ -730,6 +730,254 @@ body {
 /* //////////////////////////////////////////////////////////////////////////////// */
 
 
+/* ---------- Instagram Reel Reviews ---------- */
+.reel-reviews {
+    padding: 96px max(25px, calc((100% - 1180px) / 2)) 92px;
+    background:
+        radial-gradient(ellipse 60% 45% at 50% 0%, rgba(201, 164, 92, 0.09), transparent 70%),
+        linear-gradient(180deg, #0c0a08 0%, #130f0b 55%, #0e0b09 100%);
+    color: #f3ede4;
+    text-align: center;
+    border-top: 1px solid rgba(201, 164, 92, 0.14);
+}
+
+.reel-reviews *,
+.reel-reviews *::before,
+.reel-reviews *::after {
+    box-sizing: border-box;
+}
+
+.reel-reviews__inner {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.reel-eyebrow {
+    color: #c9a45c;
+    font-size: 11.5px;
+    letter-spacing: 4.5px;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.reel-eyebrow::before,
+.reel-eyebrow::after {
+    content: "";
+    width: 32px;
+    height: 1px;
+    background: rgba(201, 164, 92, 0.55);
+}
+
+.reel-title {
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    color: #f3ede4;
+    margin: 0 0 48px;
+}
+
+.reels-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 44px;
+}
+
+.reel-card {
+    position: relative;
+    display: block;
+    aspect-ratio: 5 / 8;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #f3ede4;
+    background: #14100c;
+    border: 1px solid rgba(201, 164, 92, 0.22);
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.48),
+        inset 0 1px 0 rgba(255, 232, 185, 0.08);
+    transition: transform .38s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color .35s ease,
+                box-shadow .35s ease;
+}
+
+.reel-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(12, 10, 8, 0.38) 0%,
+        rgba(12, 10, 8, 0.06) 28%,
+        rgba(12, 10, 8, 0.14) 58%,
+        rgba(12, 10, 8, 0.88) 100%
+    );
+    pointer-events: none;
+}
+
+.reel-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transform: scale(1.04); /* trims thin 1-2px screenshot edges */
+    transition: transform .6s cubic-bezier(0.22, 1, 0.36, 1), filter .35s ease;
+}
+
+.reel-card:hover,
+.reel-card:focus-visible {
+    transform: translateY(-7px);
+    border-color: rgba(227, 200, 138, 0.6);
+    box-shadow:
+        0 26px 56px rgba(0, 0, 0, 0.65),
+        0 0 28px rgba(201, 164, 92, 0.14);
+    outline: none;
+}
+
+.reel-card:hover img,
+.reel-card:focus-visible img {
+    transform: scale(1.09);
+    filter: brightness(1.04) contrast(1.04);
+}
+
+.reel-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(12, 10, 8, 0.62);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(201, 164, 92, 0.32);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #f3ede4;
+}
+
+.reel-badge i {
+    color: #e3c88a;
+    font-size: 12px;
+}
+
+.reel-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: rgba(12, 10, 8, 0.56);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(227, 200, 138, 0.78);
+    color: #e3c88a;
+    font-size: 17px;
+    padding-left: 3px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    transition: transform .3s ease, background-color .3s ease, color .3s ease, box-shadow .3s ease;
+}
+
+.reel-card:hover .reel-play,
+.reel-card:focus-visible .reel-play {
+    transform: translate(-50%, -50%) scale(1.1);
+    background: linear-gradient(135deg, #e3c88a, #c9a45c);
+    color: #120e0a;
+    box-shadow: 0 0 28px rgba(201, 164, 92, 0.45);
+}
+
+.reel-follow-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 30px;
+    border: 1px solid rgba(201, 164, 92, 0.65);
+    border-radius: 999px;
+    background: transparent;
+    color: #e3c88a;
+    font-size: 12px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background .3s ease, color .3s ease, border-color .3s ease, transform .3s ease;
+}
+
+.reel-follow-btn:hover,
+.reel-follow-btn:focus-visible {
+    background: linear-gradient(135deg, #d8b56c, #b98f42);
+    border-color: #d8b56c;
+    color: #120e0a;
+    transform: translateY(-2px);
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+    .reel-reviews {
+        padding: 76px 24px 72px;
+    }
+
+    .reels-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+}
+
+/* Phone — smooth horizontal swipe with peek of next card */
+@media (max-width: 640px) {
+    .reel-reviews {
+        padding: 68px 18px 64px;
+    }
+
+    .reel-title {
+        margin-bottom: 34px;
+    }
+
+    .reels-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        gap: 16px;
+        padding: 6px 2px 14px;
+        margin-bottom: 34px;
+    }
+
+    .reels-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .reel-card {
+        flex: 0 0 74%;
+        scroll-snap-align: start;
+    }
+
+    .reel-play {
+        width: 52px;
+        height: 52px;
+        font-size: 15px;
+    }
+
+    .reel-follow-btn {
+        font-size: 11px;
+        letter-spacing: 1.6px;
+        padding: 13px 22px;
+    }
+}
+
 /* ---------- Reviews ---------- */
 .about-reviews {
     /* full-width dark background matching site obsidian & champagne gold */
