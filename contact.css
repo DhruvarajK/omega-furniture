@@ -81,7 +81,7 @@ body {
     padding: 125px 25px 80px;
     background:
         linear-gradient(180deg, rgba(10, 9, 8, .78), rgba(10, 9, 8, .9)),
-        url('images/contact.png') center / cover no-repeat fixed;
+        url('images/opt/contact-bg-1672.webp') center / cover no-repeat fixed;
     color: var(--ink);
     font-family: 'Inter', system-ui, sans-serif;
     font-weight: 300;

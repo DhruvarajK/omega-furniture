@@ -89,7 +89,7 @@ body {
     padding: 130px 12% 150px;
     background:
         linear-gradient(90deg, rgba(20, 17, 13, .88), rgba(20, 17, 13, .5)),
-        url('images/about-hero.png') center / cover no-repeat;
+        url('images/opt/about-hero-1672.webp') center / cover no-repeat;
     clip-path: polygon(0 0, 100% 0, 100% 82%, 72% 100%, 0 86%);
     overflow: hidden;
 }
@@ -372,8 +372,7 @@ body {
     padding: 150px 12%;
     background:
         linear-gradient(90deg, rgba(20, 17, 13, .88), rgba(20, 17, 13, .55)),
-        url('images/about-banner.png') center / cover no-repeat,
-        url('images/about-hero.png') center / cover no-repeat;
+        url('images/opt/about-hero-1672.webp') center / cover no-repeat;
     clip-path: polygon(0 12%, 28% 0, 100% 10%, 100% 90%, 70% 100%, 0 92%);
     overflow: hidden;
 }
@@ -731,4 +730,18 @@ img { max-width: 100%; }
     .about-story-images img { height: 140px; }
     .about-hero p, .about-banner p { font-size: 15px; letter-spacing: 1px; }
     .about-btn { padding: 12px 20px; font-size: 12px; }
+}
+
+/* Smaller hero image on phones */
+@media (max-width: 768px) {
+    .about-hero {
+        background:
+            linear-gradient(90deg, rgba(20, 17, 13, .88), rgba(20, 17, 13, .5)),
+            url('images/opt/about-hero-960.webp') center / cover no-repeat;
+    }
+    .about-banner {
+        background:
+            linear-gradient(90deg, rgba(20, 17, 13, .88), rgba(20, 17, 13, .55)),
+            url('images/opt/about-hero-960.webp') center / cover no-repeat;
+    }
 }

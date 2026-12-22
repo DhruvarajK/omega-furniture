@@ -74,10 +74,19 @@
 .post-tip strong { display: block; color: var(--accent); margin-bottom: 4px; font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; }
 .post-tip p { margin: 0; font-size: 1rem; }
 
-/* Show only the post that was clicked */
-.post { display: none; }
-.post:target { display: block; }
-.posts:not(:has(.post:target)) .post:first-of-type { display: block; }
+/* Breadcrumb, enquiry buttons and related links */
+.breadcrumb { margin: 32px 0 24px; font-size: .9rem; color: var(--muted); }
+.breadcrumb ol { display: flex; flex-wrap: wrap; gap: 4px 0; list-style: none; padding: 0; }
+.breadcrumb li + li::before { content: "/"; margin: 0 10px; opacity: .5; }
+.breadcrumb a:hover, .related a:hover { text-decoration: underline; }
+.post-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px; }
+.post-cta a { padding: 12px 22px; border: 1px solid var(--ink); border-radius: 999px; font-size: .95rem; }
+.post-cta a:first-child { background: var(--ink); color: #1c1713; }
+.post-cta a:hover { opacity: .85; }
+.related { margin-top: 48px; padding-top: 28px; border-top: 1px solid rgba(255, 255, 255, .15); }
+.related h2 { font-size: 1.25rem; font-weight: 500; margin-bottom: 12px; }
+.related ul { list-style: none; padding: 0; margin: 0 0 28px; display: flex; flex-wrap: wrap; gap: 10px; }
+.related li a { display: block; padding: 8px 16px; border-radius: 999px; background: #393429; font-size: .92rem; }
 
 /* Mobile */
 @media (max-width: 760px) {
